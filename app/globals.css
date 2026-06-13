@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  @apply bg-abyss text-ivory antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-abyss;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-display font-bold text-balance;
+}
+
+h1 {
+  @apply text-5xl leading-tight;
+}
+
+h2 {
+  @apply text-4xl leading-tight;
+}
+
+h3 {
+  @apply text-3xl leading-snug;
+}
+
+h4 {
+  @apply text-2xl;
+}
+
+p {
+  @apply font-body text-lg leading-relaxed;
+}
+
+small {
+  @apply text-sm font-body;
+}
+
+/* Component defaults */
+button {
+  @apply transition-all duration-200 ease-out;
+}
+
+a {
+  @apply text-violet-light hover:text-gold-primary transition-colors;
+}
+
+/* Glass effect backgrounds */
+.glass {
+  @apply bg-glass-dark backdrop-blur-sm border border-white border-opacity-10;
+}
+
+.glass-gold {
+  background: linear-gradient(135deg, rgba(214, 168, 79, 0.1), transparent);
+  @apply border border-gold-primary border-opacity-30;
+}
+
+.glass-violet {
+  background: linear-gradient(135deg, rgba(129, 32, 247, 0.1), transparent);
+  @apply border border-violet-primary border-opacity-30;
+}
+
+/* Glow effects */
+.glow-gold {
+  @apply shadow-gold-glow;
+}
+
+.glow-violet {
+  @apply shadow-violet-glow;
+}
+
+/* Loading states */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+  background: linear-gradient(90deg, rgba(214, 168, 79, 0.1) 0%, rgba(214, 168, 79, 0.3) 50%, rgba(214, 168, 79, 0.1) 100%);
+  background-size: 1000px 100%;
+}
+
+/* Scroll styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-abyss-light;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-charcoal rounded-full hover:bg-smoke;
+}
